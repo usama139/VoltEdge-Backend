@@ -1,0 +1,20 @@
+{
+  "name": "smart-gadgets-backend",
+  "version": "1.0.0",
+  "description": "MERN Stack Backend for Smart Gadgets E-Commerce",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed/seedProducts.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.12.1",
+    "multer": "^2.5.0"
+  }
+}
